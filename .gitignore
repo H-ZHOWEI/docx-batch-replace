@@ -1,0 +1,15 @@
+# PyInstaller 打包中间产物
+build/
+__pycache__/
+*.pyc
+
+# 运行时产物（备份文件夹、日志）
+backup_*/
+*.log
+
+# Word 临时锁定文件
+~$*
+
+# 系统杂项
+Thumbs.db
+desktop.ini
