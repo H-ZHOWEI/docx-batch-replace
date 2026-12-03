@@ -1,0 +1,20 @@
+{
+  "name": "Word 批量替换",
+  "description": "批量替换文件夹内所有 Word 文档的指定文字，覆盖正文/表格/页眉/页脚，改前自动备份，支持正则。",
+  "version": "1.1.0",
+  "platforms": [
+    "pc"
+  ],
+  "category": "办公工具",
+  "icon": "📝",
+  "color": "#2B57D0",
+  "tags": [
+    "Word",
+    "批量替换",
+    "正则"
+  ],
+  "homepage": "https://github.com/H-ZHOWEI/docx-batch-replace",
+  "fallback": {
+    "pc": "dist/docx批量替换.exe"
+  }
+}
